@@ -1,87 +1,53 @@
 
-# Introduction to LLM Agents
+## Introduction to LLM Agents
 
-## 1. What Are LLM Agents?
+### 1. What Are LLM Agents?
 
-Large Language Model (LLM) agents are systems that use LLMs to understand goals, reason, plan, and execute actions using tools or external environments.
+Large Language Model (LLM) agents are systems that use LLMs to understand goals, reason about tasks, make decisions, and perform actions using tools or external environments.
 
-Unlike conventional LLM applications that primarily generate responses, agents can perform multi-step tasks through an iterative process of reasoning, acting, and observing results.
+Unlike conventional LLM applications that primarily generate responses, LLM agents can perform multi-step tasks and adapt their actions based on observed results.
 
-**Key idea:** LLMs generate responses; LLM agents use LLMs to make decisions and take actions toward a goal.
+**Key idea:** An LLM generates responses, while an LLM agent uses an LLM to make decisions and take actions toward a goal.
 
-## 2. Core Components
+### 2. LLM vs. LLM Agent
 
-| Component | Function |
-|---|---|
-| LLM | Understands instructions and supports reasoning |
-| Planning | Breaks complex tasks into smaller steps |
-| Memory | Stores and retrieves relevant information |
-| Tools | Enables interaction with external systems |
-| Environment | Provides information and receives actions |
-| Feedback | Evaluates results and guides subsequent actions |
+| Aspect | Conventional LLM | LLM Agent |
+|---|---|---|
+| Main function | Generate responses | Achieve goals |
+| Interaction | Prompt and response | Iterative interaction |
+| Planning | Usually limited | Can plan multiple steps |
+| Tool use | May be unavailable | Can use external tools |
+| Feedback | Receives new prompts | Observes action results |
 
-## 3. LLM Agent Workflow
+### 3. Key Characteristics
 
-A typical LLM agent follows an iterative workflow:
+- **Reasoning:** Analyzes instructions and available information.
+- **Autonomy:** Selects actions toward an assigned goal.
+- **Planning:** Breaks complex tasks into smaller steps.
+- **Tool use:** Interacts with external systems and resources.
+- **Adaptability:** Adjusts actions based on observations.
+- **Memory:** Retains and retrieves relevant information.
 
-1. **Goal:** Receive a user task.
-2. **Reasoning:** Understand the task and available information.
-3. **Planning:** Determine the steps required.
-4. **Action:** Select and execute an action, such as calling a tool.
-5. **Observation:** Receive and analyze the result.
-6. **Feedback:** Evaluate whether the task is completed.
-7. **Response:** Return the result or continue the process.
+### 4. Approaches
 
-### Workflow Diagram
-
-## LLM Agent Workflow
-<img
-  src="https://github.com/user-attachments/assets/f5265e73-ed65-47f8-a422-feab323ffc61"
-  alt="LLM Agent Architecture and Workflow"
-  width="700"
-/>
-## 4. Types of LLM Agents
-
-| Type | Description |
-|---|---|
-| Single-agent | One agent performs a task |
-| Tool-augmented | Uses external tools and APIs |
-| Planning-based | Decomposes tasks into steps |
-| Memory-augmented | Uses stored information |
-| Multi-agent | Multiple agents collaborate on tasks |
-
-## 5. Key Research Approaches
-
-- **Chain-of-Thought (CoT):** Intermediate reasoning.
-- **ReAct:** Combines reasoning and actions.
+- **Chain-of-Thought (CoT):** Encourages intermediate reasoning.
+- **ReAct:** Combines reasoning and acting.
 - **Tree of Thoughts (ToT):** Explores multiple reasoning paths.
-- **Toolformer:** Investigates tool-use capabilities.
-- **RAG:** Grounds responses in external knowledge.
+- **Toolformer:** Investigates how LLMs can learn to use tools.
 - **Reflexion:** Uses feedback to improve subsequent attempts.
 
-## 6. Key Challenges
+### 5. Key Challenges
 
 - Reasoning and planning reliability.
-- Tool selection and execution errors.
 - Hallucination and factual accuracy.
+- Tool selection and execution errors.
 - Memory management.
 - Long-horizon task execution.
-- Multi-agent coordination.
-- Evaluation, safety, and security.
+- Agent evaluation and safety.
+- Multi-agent communication and coordination.
+- Trustworthy and autonomous agents.
 
-## 7. Frameworks and Technologies
-
-| Technology | Application |
-|---|---|
-| LangChain | LLM applications and agents |
-| LangGraph | Stateful agent workflows |
-| smolagents | Lightweight agent development |
-| AutoGen | Multi-agent systems |
-| CrewAI | Role-based agent collaboration |
-| ChromaDB | Vector retrieval |
-| Neo4j | Graph-based knowledge representation |
-
-## 8. References
+## 7. References
 
 1. Yao et al. (2023). [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629).
 2. Schick et al. (2023). [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761).
@@ -89,6 +55,5 @@ A typical LLM agent follows an iterative workflow:
 4. Wang et al. (2024). [A Survey on Large Language Model Based Autonomous Agents](https://doi.org/10.1007/s11704-024-40231-1).
 5. Li et al. (2024). [A Survey on LLM-Based Multi-Agent Systems](https://doi.org/10.1007/s44336-024-00009-2).
 
----
 
-**Next:** [Agent Architecture](../02-Agent-Architecture/README.md)
+**Next:** [LLM Agent Architecture](../02-Agent-Architecture/README.md)
