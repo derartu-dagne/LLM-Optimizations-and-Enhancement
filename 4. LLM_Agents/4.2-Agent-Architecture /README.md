@@ -21,11 +21,10 @@ LLM agent architecture describes how different components are organized and conn
 The following diagram illustrates the main components and their interaction during task execution.
 
 <img
-  src="https://github.com/user-attachments/assets/f5265e73-ed65-47f8-a422-feab323ffc61"
+  src="https://github.com/user-attachments/assets/22c353e5-07a3-45d5-8298-d8b453579db7"
   alt="LLM Agent Architecture and Workflow"
   width="700"
 />
-
 ### 4. Agent Execution Workflow
 
 1. **Receive Goal:** Accept a user instruction.
